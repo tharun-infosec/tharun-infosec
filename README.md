@@ -35,12 +35,36 @@ I focus on applying cybersecurity concepts through hands-on labs, documented sec
 
 ---
 
+
 ## Professional Certifications
 
-| Certification | Issuer | Achievement |
-|---|---|---|
-| Certified Ethical Hacker (CEH) | EC-Council | 117/125 — 93.6% |
-| Security, Compliance, and Identity Fundamentals (SC-900) | Microsoft | 985/1000 — Scaled Score |
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&amp;a=amlTvaotldjNWY4SJYljKdDir4a%2BbNW0ooHxD4wkjWk%3D">
+<img src="./CEH_2E345519D3F7.png" width="140" alt="Certified Ethical Hacker"/>
+</a>
+<h3>Certified Ethical Hacker (CEH)</h3>
+<strong>EC-Council</strong>
+<p>117/125 — 93.6%</p>
+<a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&amp;a=amlTvaotldjNWY4SJYljKdDir4a%2BbNW0ooHxD4wkjWk%3D">Verify Credential</a>
+</td>
+<td align="center" width="50%">
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/MARITHARUN-2485/70412F22CC895CC6?sharingId=8E69E79F74790EFA">
+<img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg?branch=main" width="140" alt="Microsoft Certified Fundamentals"/>
+</a>
+<h3>Microsoft Certified: SC-900</h3>
+<strong>Microsoft</strong>
+<p>Security, Compliance, and Identity Fundamentals</p>
+<p>985/1000 — Scaled Score</p>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/MARITHARUN-2485/70412F22CC895CC6?sharingId=8E69E79F74790EFA">Verify Credential</a>
+</td>
+</tr>
+</table>
+
+</div>
 
 ## Education and Professional Training
 
@@ -51,6 +75,7 @@ I focus on applying cybersecurity concepts through hands-on labs, documented sec
 | Certified Ethical Hacker v13 Training | Completed — June 2026 |
 
 ---
+
 
 ## Featured Cybersecurity Projects
 
