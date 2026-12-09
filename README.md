@@ -4,11 +4,7 @@
 
 <img src="./cybersecurity-banner.jpg" alt="Mari Tharun C.P - Cybersecurity Portfolio" width="100%"/>
 
-# MARI THARUN C.P
 
-### Cybersecurity | Security Operations | Ethical Hacking
-
-**Detect · Investigate · Respond · Secure**
 
 ![CEH](https://img.shields.io/badge/CEH-Certified-B91C1C?style=for-the-badge)
 ![Microsoft](https://img.shields.io/badge/Microsoft-SC--900-0078D4?style=for-the-badge&logo=microsoft)
