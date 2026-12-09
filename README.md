@@ -1,7 +1,8 @@
 
+
 <div align="center">
 
-<img src="https://github.com/tharun-infosec.png" width="130" alt="Tharun Cybersecurity Logo"/>
+<img src="./cybersecurity-banner.jpg" alt="Mari Tharun C.P - Cybersecurity Portfolio" width="100%"/>
 
 # MARI THARUN C.P
 
